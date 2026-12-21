@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-21",
   "lookback_days": 28,
   "triage_thresholds": {
     "profile": {
@@ -7,16 +7,16 @@
       "high_visibility_min": 3,
       "low_ctr_max": 0,
       "meaningful_sessions_min": 0,
-      "low_engagement_max": 1.7,
+      "low_engagement_max": 0.0,
       "sample_size": 49
     },
     "listing": {
       "low_visibility_max": 0,
-      "high_visibility_min": 3,
+      "high_visibility_min": 7,
       "low_ctr_max": 0,
       "meaningful_sessions_min": 1,
       "low_engagement_max": 0.0,
-      "sample_size": 117
+      "sample_size": 119
     }
   },
   "listings": [
@@ -30,17 +30,18 @@
       "posted_date": "2026-01-08",
       "gsc": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 5,
         "ctr": 0,
-        "position": 7.7,
+        "position": 8.8,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 0.0,
+        "sessions": 3,
+        "pageviews": 3,
+        "avg_engagement_seconds": 4.7,
         "traffic_sources": {
-          "Direct": 1
+          "Direct": 2,
+          "Referral": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": 0,
@@ -58,9 +59,9 @@
       "posted_date": "2026-04-04",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 0,
         "ctr": 0,
-        "position": 5,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
@@ -72,7 +73,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "listing_165",
@@ -84,9 +85,9 @@
       "posted_date": "2026-09-06",
       "gsc": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 5.5,
+        "position": 8,
         "top_queries": []
       },
       "ga4": {
@@ -110,19 +111,19 @@
       "posted_date": "2026-12-07",
       "gsc": {
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 11,
         "ctr": 0,
-        "position": 33.3,
+        "position": 36.7,
         "top_queries": [
           {
             "query": "florham park chemistry tutoring",
             "clicks": 0,
-            "impressions": 1
+            "impressions": 2
           },
           {
             "query": "millburn chemistry tutoring",
             "clicks": 0,
-            "impressions": 2
+            "impressions": 4
           },
           {
             "query": "online chemistry tutors for 11th grader",
@@ -160,15 +161,17 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
-        "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "sessions": 1,
+        "pageviews": 1,
+        "avg_engagement_seconds": 10.0,
+        "traffic_sources": {
+          "Referral": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "low_visibility"
     },
     {
       "id": "profile_24",
@@ -191,7 +194,7 @@
         "avg_engagement_seconds": 0.0,
         "traffic_sources": {},
         "contact_clicks": 0,
-        "connect_pageviews": 0,
+        "connect_pageviews": 1,
         "outbound_clicks_by_domain": {}
       },
       "triage_flag": "new_no_data"
@@ -206,9 +209,9 @@
       "posted_date": "2026-03-25",
       "gsc": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 6.5,
+        "position": 6.7,
         "top_queries": []
       },
       "ga4": {
@@ -219,7 +222,7 @@
           "Direct": 2,
           "Organic Social": 1
         },
-        "contact_clicks": 0,
+        "contact_clicks": 1,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
@@ -241,10 +244,11 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 48.0,
+        "sessions": 3,
+        "pageviews": 2,
+        "avg_engagement_seconds": 29.0,
         "traffic_sources": {
+          "Organic Search": 2,
           "Direct": 1
         },
         "contact_clicks": 0,
@@ -318,6 +322,41 @@
       "post_type": "listing",
       "posted_date": "2026-04-06",
       "gsc": {
+        "clicks": 1,
+        "impressions": 7,
+        "ctr": 0.14285714285714285,
+        "position": 30.7,
+        "top_queries": [
+          {
+            "query": "young writers online",
+            "clicks": 0,
+            "impressions": 4
+          }
+        ]
+      },
+      "ga4": {
+        "sessions": 4,
+        "pageviews": 4,
+        "avg_engagement_seconds": 15.8,
+        "traffic_sources": {
+          "Direct": 3,
+          "Organic Search": 1
+        },
+        "contact_clicks": 0,
+        "connect_pageviews": null,
+        "outbound_clicks_by_domain": {}
+      },
+      "triage_flag": "healthy"
+    },
+    {
+      "id": "listing_38",
+      "member_id": "25",
+      "member_name": "Kate Mitchell",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/writing-through-history",
+      "title": "Writing Through History",
+      "post_type": "listing",
+      "posted_date": "2026-04-20",
+      "gsc": {
         "clicks": 0,
         "impressions": 0,
         "ctr": 0,
@@ -338,34 +377,6 @@
       "triage_flag": "low_visibility"
     },
     {
-      "id": "listing_38",
-      "member_id": "25",
-      "member_name": "Kate Mitchell",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/writing-through-history",
-      "title": "Writing Through History",
-      "post_type": "listing",
-      "posted_date": "2026-04-20",
-      "gsc": {
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0,
-        "top_queries": []
-      },
-      "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 0.0,
-        "traffic_sources": {
-          "Organic Search": 1
-        },
-        "contact_clicks": 0,
-        "connect_pageviews": null,
-        "outbound_clicks_by_domain": {}
-      },
-      "triage_flag": "low_visibility"
-    },
-    {
       "id": "listing_39",
       "member_id": "25",
       "member_name": "Kate Mitchell",
@@ -374,19 +385,17 @@
       "post_type": "listing",
       "posted_date": "2026-04-06",
       "gsc": {
-        "clicks": 1,
+        "clicks": 0,
         "impressions": 1,
-        "ctr": 1,
-        "position": 6,
+        "ctr": 0,
+        "position": 1,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 4.0,
-        "traffic_sources": {
-          "Organic Search": 1
-        },
+        "sessions": 0,
+        "pageviews": 0,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {},
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
@@ -402,19 +411,19 @@
       "post_type": "listing",
       "posted_date": "2026-05-22",
       "gsc": {
-        "clicks": 1,
-        "impressions": 2,
+        "clicks": 2,
+        "impressions": 4,
         "ctr": 0.5,
-        "position": 4.5,
+        "position": 2.8,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 3,
-        "pageviews": 3,
-        "avg_engagement_seconds": 3.7,
+        "sessions": 4,
+        "pageviews": 4,
+        "avg_engagement_seconds": 4.2,
         "traffic_sources": {
           "Direct": 2,
-          "Organic Search": 1
+          "Organic Search": 2
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -432,9 +441,9 @@
       "posted_date": "2026-03-09",
       "gsc": {
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 6,
         "ctr": 0,
-        "position": 7,
+        "position": 8,
         "top_queries": []
       },
       "ga4": {
@@ -484,9 +493,9 @@
       "posted_date": "2026-03-09",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 0,
         "ctr": 0,
-        "position": 3,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
@@ -498,7 +507,7 @@
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "listing_48",
@@ -510,9 +519,9 @@
       "posted_date": "2026-04-14",
       "gsc": {
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 11,
         "ctr": 0,
-        "position": 14,
+        "position": 12.8,
         "top_queries": [
           {
             "query": "live online german classes for homeschoolers",
@@ -522,11 +531,11 @@
         ]
       },
       "ga4": {
-        "sessions": 5,
-        "pageviews": 5,
-        "avg_engagement_seconds": 4.2,
+        "sessions": 3,
+        "pageviews": 3,
+        "avg_engagement_seconds": 4.7,
         "traffic_sources": {
-          "Organic Social": 4,
+          "Organic Social": 2,
           "Direct": 1
         },
         "contact_clicks": 0,
@@ -599,9 +608,9 @@
       "posted_date": "2026-05-07",
       "gsc": {
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 29,
         "ctr": 0,
-        "position": 17.0,
+        "position": 15.4,
         "top_queries": [
           {
             "query": "reading detective rx",
@@ -631,9 +640,9 @@
       "posted_date": "2026-05-07",
       "gsc": {
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 20,
         "ctr": 0,
-        "position": 11.2,
+        "position": 10,
         "top_queries": [
           {
             "query": "detective grade 2",
@@ -675,12 +684,10 @@
         ]
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
+        "sessions": 0,
+        "pageviews": 0,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {
-          "Organic Social": 1
-        },
+        "traffic_sources": {},
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
@@ -723,9 +730,9 @@
       "posted_date": "2026-03-13",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 3,
         "ctr": 0,
-        "position": 1,
+        "position": 2,
         "top_queries": []
       },
       "ga4": {
@@ -737,7 +744,7 @@
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "listing_50",
@@ -749,17 +756,17 @@
       "posted_date": "2026-04-15",
       "gsc": {
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 7,
         "ctr": 0,
         "position": 8,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 2,
-        "pageviews": 2,
-        "avg_engagement_seconds": 29.0,
+        "sessions": 4,
+        "pageviews": 4,
+        "avg_engagement_seconds": 14.5,
         "traffic_sources": {
-          "Direct": 2
+          "Direct": 4
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -776,22 +783,24 @@
       "post_type": "profile",
       "posted_date": "2026-03-13",
       "gsc": {
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 7.4,
+        "clicks": 1,
+        "impressions": 10,
+        "ctr": 0.1,
+        "position": 6.2,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
-        "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "sessions": 1,
+        "pageviews": 1,
+        "avg_engagement_seconds": 39.0,
+        "traffic_sources": {
+          "Organic Search": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_11",
@@ -820,7 +829,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_12",
@@ -839,10 +848,10 @@
       },
       "ga4": {
         "sessions": 2,
-        "pageviews": 1,
-        "avg_engagement_seconds": 3.5,
+        "pageviews": 2,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Search": 2
+          "Direct": 2
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -914,24 +923,24 @@
       "posted_date": "2026-03-13",
       "gsc": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 3,
+        "position": 1,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 11,
-        "pageviews": 10,
-        "avg_engagement_seconds": 4.2,
+        "sessions": 4,
+        "pageviews": 4,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Social": 7,
-          "Direct": 4
+          "Direct": 2,
+          "Organic Social": 2
         },
         "contact_clicks": 0,
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "listing_14",
@@ -973,7 +982,7 @@
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 3,
+        "position": 12,
         "top_queries": []
       },
       "ga4": {
@@ -1003,11 +1012,10 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 3,
-        "pageviews": 3,
+        "sessions": 1,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Social": 2,
           "Direct": 1
         },
         "contact_clicks": 0,
@@ -1026,9 +1034,9 @@
       "posted_date": "2026-04-30",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 0,
         "ctr": 0,
-        "position": 2,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
@@ -1040,7 +1048,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "listing_67",
@@ -1051,10 +1059,10 @@
       "post_type": "listing",
       "posted_date": "2026-05-04",
       "gsc": {
-        "clicks": 3,
-        "impressions": 113,
-        "ctr": 0.02654867256637168,
-        "position": 14.3,
+        "clicks": 2,
+        "impressions": 115,
+        "ctr": 0.017391304347826087,
+        "position": 13.1,
         "top_queries": [
           {
             "query": "avenue of inquiry",
@@ -1064,7 +1072,7 @@
           {
             "query": "spelling inquiry",
             "clicks": 0,
-            "impressions": 4
+            "impressions": 1
           },
           {
             "query": "structured word",
@@ -1084,12 +1092,12 @@
         ]
       },
       "ga4": {
-        "sessions": 4,
-        "pageviews": 4,
-        "avg_engagement_seconds": 21.8,
+        "sessions": 3,
+        "pageviews": 3,
+        "avg_engagement_seconds": 2.7,
         "traffic_sources": {
           "Direct": 2,
-          "Organic Search": 2
+          "Organic Search": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -1107,9 +1115,9 @@
       "posted_date": "2026-03-13",
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
+        "impressions": 2,
         "ctr": 0,
-        "position": 0,
+        "position": 8,
         "top_queries": []
       },
       "ga4": {
@@ -1118,10 +1126,10 @@
         "avg_engagement_seconds": 0.0,
         "traffic_sources": {},
         "contact_clicks": 0,
-        "connect_pageviews": 3,
+        "connect_pageviews": 4,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "listing_35",
@@ -1133,9 +1141,9 @@
       "posted_date": "2026-04-01",
       "gsc": {
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 11,
         "ctr": 0,
-        "position": 35.1,
+        "position": 35.7,
         "top_queries": []
       },
       "ga4": {
@@ -1191,28 +1199,27 @@
       "posted_date": "2026-03-20",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 0,
         "ctr": 0,
-        "position": 11,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 49,
-        "pageviews": 55,
-        "avg_engagement_seconds": 8.8,
+        "sessions": 17,
+        "pageviews": 22,
+        "avg_engagement_seconds": 4.8,
         "traffic_sources": {
-          "Organic Social": 42,
-          "Direct": 6,
-          "Unassigned": 1
+          "Organic Social": 13,
+          "Direct": 4
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {
-          "expeditionspanish.com": 9,
-          "instagram.com": 2
+          "instagram.com": 2,
+          "expeditionspanish.com": 1
         }
       },
-      "triage_flag": "healthy"
+      "triage_flag": "low_visibility"
     },
     {
       "id": "profile_40",
@@ -1250,10 +1257,16 @@
       "posted_date": "2026-03-30",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 10,
-        "top_queries": []
+        "position": 8.5,
+        "top_queries": [
+          {
+            "query": "wring struggle online",
+            "clicks": 0,
+            "impressions": 1
+          }
+        ]
       },
       "ga4": {
         "sessions": 3,
@@ -1278,9 +1291,9 @@
       "posted_date": "2026-03-13",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 0,
         "ctr": 0,
-        "position": 6,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
@@ -1292,7 +1305,7 @@
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "listing_32",
@@ -1365,8 +1378,8 @@
       },
       "ga4": {
         "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 0.0,
+        "pageviews": 4,
+        "avg_engagement_seconds": 79.0,
         "traffic_sources": {
           "Organic Social": 1
         },
@@ -1412,21 +1425,23 @@
       "posted_date": "2026-04-05",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 0,
         "ctr": 0,
-        "position": 2,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 1,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Direct": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "low_visibility"
     },
     {
       "id": "profile_45",
@@ -1438,14 +1453,14 @@
       "posted_date": "2026-03-16",
       "gsc": {
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 33,
         "ctr": 0,
         "position": 12.3,
         "top_queries": [
           {
             "query": "be education",
             "clicks": 0,
-            "impressions": 4
+            "impressions": 6
           },
           {
             "query": "be education llc",
@@ -1453,12 +1468,17 @@
             "impressions": 1
           },
           {
-            "query": "brandy dahlen yun",
+            "query": "being education",
             "clicks": 0,
             "impressions": 1
           },
           {
-            "query": "maiden name",
+            "query": "brandy dahlen",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "brandy dahlen yun",
             "clicks": 0,
             "impressions": 1
           }
@@ -1493,12 +1513,12 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 6,
-        "pageviews": 6,
-        "avg_engagement_seconds": 1.2,
+        "sessions": 2,
+        "pageviews": 2,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Social": 4,
-          "Direct": 2
+          "Direct": 1,
+          "Organic Social": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -1522,17 +1542,17 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 5,
-        "pageviews": 5,
-        "avg_engagement_seconds": 3.8,
+        "sessions": 1,
+        "pageviews": 1,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Social": 5
+          "Organic Social": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "listing_45",
@@ -1544,9 +1564,9 @@
       "posted_date": "2026-04-06",
       "gsc": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 0,
         "ctr": 0,
-        "position": 7.3,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
@@ -1562,7 +1582,7 @@
           "beeducationandtutoring.org": 1
         }
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "low_visibility"
     },
     {
       "id": "listing_148",
@@ -1580,13 +1600,13 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 6,
-        "pageviews": 6,
-        "avg_engagement_seconds": 2.8,
+        "sessions": 3,
+        "pageviews": 3,
+        "avg_engagement_seconds": 2.3,
         "traffic_sources": {
-          "Organic Social": 4,
           "Direct": 1,
-          "Organic Search": 1
+          "Organic Search": 1,
+          "Organic Social": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -1606,18 +1626,23 @@
       "posted_date": "2026-08-13",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 2,
-        "top_queries": []
+        "position": 6.5,
+        "top_queries": [
+          {
+            "query": "mandarin tuition",
+            "clicks": 0,
+            "impressions": 1
+          }
+        ]
       },
       "ga4": {
-        "sessions": 11,
-        "pageviews": 11,
-        "avg_engagement_seconds": 0.5,
+        "sessions": 2,
+        "pageviews": 2,
+        "avg_engagement_seconds": 3.0,
         "traffic_sources": {
-          "Organic Social": 10,
-          "Direct": 1
+          "Organic Social": 2
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -1670,15 +1695,17 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 2,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Referral": 2
+        },
         "contact_clicks": 0,
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "low_visibility"
     },
     {
       "id": "listing_28",
@@ -1690,16 +1717,10 @@
       "posted_date": "2026-04-01",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 0,
         "ctr": 0,
-        "position": 10,
-        "top_queries": [
-          {
-            "query": "6th grade math tutoring online for a kid switching to a harder middle school",
-            "clicks": 0,
-            "impressions": 1
-          }
-        ]
+        "position": 0,
+        "top_queries": []
       },
       "ga4": {
         "sessions": 1,
@@ -1712,7 +1733,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "low_visibility"
     },
     {
       "id": "listing_29",
@@ -1730,15 +1751,17 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 3,
+        "pageviews": 3,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Organic Social": 3
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "low_visibility"
     },
     {
       "id": "listing_30",
@@ -1750,28 +1773,43 @@
       "posted_date": "2026-04-01",
       "gsc": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 17,
         "ctr": 0,
-        "position": 15.8,
+        "position": 21.3,
         "top_queries": [
+          {
+            "query": "online pre algebra tutor",
+            "clicks": 0,
+            "impressions": 1
+          },
           {
             "query": "online pre algebra tutor for 12th graders",
             "clicks": 0,
             "impressions": 2
           },
           {
+            "query": "online pre algebra tutor for 9th grade",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
             "query": "online pre algebra tutor for high schooler",
             "clicks": 0,
             "impressions": 2
+          },
+          {
+            "query": "online pre algebra tutoring",
+            "clicks": 0,
+            "impressions": 1
           }
         ]
       },
       "ga4": {
-        "sessions": 2,
-        "pageviews": 1,
-        "avg_engagement_seconds": 2.5,
+        "sessions": 3,
+        "pageviews": 2,
+        "avg_engagement_seconds": 2.7,
         "traffic_sources": {
-          "Referral": 2
+          "Referral": 3
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -1788,25 +1826,26 @@
       "post_type": "profile",
       "posted_date": "2026-03-16",
       "gsc": {
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 14.3,
+        "clicks": 2,
+        "impressions": 10,
+        "ctr": 0.2,
+        "position": 10.5,
         "top_queries": []
       },
       "ga4": {
         "sessions": 3,
         "pageviews": 3,
-        "avg_engagement_seconds": 4.7,
+        "avg_engagement_seconds": 35.0,
         "traffic_sources": {
-          "Organic Social": 2,
-          "Direct": 1
+          "Direct": 1,
+          "Organic Search": 1,
+          "Organic Social": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_17",
@@ -1844,9 +1883,9 @@
       "posted_date": "2026-03-22",
       "gsc": {
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 12.5,
+        "position": 14,
         "top_queries": []
       },
       "ga4": {
@@ -1858,7 +1897,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_19",
@@ -1870,10 +1909,31 @@
       "posted_date": "2026-03-22",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 10,
         "ctr": 0,
-        "position": 1,
-        "top_queries": []
+        "position": 30.4,
+        "top_queries": [
+          {
+            "query": "beginner clarinet lessons online",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "clarinet lessons online",
+            "clicks": 0,
+            "impressions": 2
+          },
+          {
+            "query": "online clarinet class",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "online clarinet lessons",
+            "clicks": 0,
+            "impressions": 6
+          }
+        ]
       },
       "ga4": {
         "sessions": 1,
@@ -1886,7 +1946,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "listing_20",
@@ -1897,15 +1957,15 @@
       "post_type": "listing",
       "posted_date": "2026-03-22",
       "gsc": {
-        "clicks": 0,
-        "impressions": 34,
-        "ctr": 0,
-        "position": 33.7,
+        "clicks": 1,
+        "impressions": 42,
+        "ctr": 0.023809523809523808,
+        "position": 32.9,
         "top_queries": [
           {
             "query": "live online trumpet lessons",
             "clicks": 0,
-            "impressions": 3
+            "impressions": 11
           }
         ]
       },
@@ -1922,7 +1982,7 @@
           "linktr.ee": 1
         }
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_21",
@@ -1988,9 +2048,9 @@
       "posted_date": "2026-03-22",
       "gsc": {
         "clicks": 0,
-        "impressions": 63,
+        "impressions": 79,
         "ctr": 0,
-        "position": 36.9,
+        "position": 36.8,
         "top_queries": [
           {
             "query": "at home violin lessons",
@@ -2010,7 +2070,7 @@
           {
             "query": "live online violin lessons",
             "clicks": 0,
-            "impressions": 7
+            "impressions": 13
           },
           {
             "query": "online violin",
@@ -2072,10 +2132,12 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
-        "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "sessions": 1,
+        "pageviews": 1,
+        "avg_engagement_seconds": 27.0,
+        "traffic_sources": {
+          "Organic Search": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
@@ -2092,9 +2154,9 @@
       "posted_date": "2026-03-17",
       "gsc": {
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 5,
         "ctr": 0,
-        "position": 3.6,
+        "position": 2,
         "top_queries": []
       },
       "ga4": {
@@ -2125,11 +2187,11 @@
       },
       "ga4": {
         "sessions": 3,
-        "pageviews": 4,
+        "pageviews": 3,
         "avg_engagement_seconds": 6.7,
         "traffic_sources": {
-          "Organic Social": 2,
-          "Direct": 1
+          "Direct": 2,
+          "Organic Social": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -2137,7 +2199,7 @@
           "lora-danley-s-school.teachable.com": 1
         }
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_74",
@@ -2149,19 +2211,19 @@
       "posted_date": "2026-05-10",
       "gsc": {
         "clicks": 1,
-        "impressions": 6,
-        "ctr": 0.16666666666666666,
-        "position": 3.5,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 4,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 5,
-        "pageviews": 5,
-        "avg_engagement_seconds": 10.4,
+        "sessions": 6,
+        "pageviews": 6,
+        "avg_engagement_seconds": 8.7,
         "traffic_sources": {
+          "Direct": 2,
           "Email": 2,
-          "Organic Search": 2,
-          "Direct": 1
+          "Organic Search": 2
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -2207,9 +2269,9 @@
       "posted_date": "2026-03-17",
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
+        "impressions": 3,
         "ctr": 0,
-        "position": 0,
+        "position": 2.3,
         "top_queries": []
       },
       "ga4": {
@@ -2223,7 +2285,7 @@
         "connect_pageviews": 1,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_visibility"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "listing_102",
@@ -2241,12 +2303,10 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 5.0,
-        "traffic_sources": {
-          "Direct": 1
-        },
+        "sessions": 0,
+        "pageviews": 0,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {},
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
@@ -2323,15 +2383,18 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
-        "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "sessions": 5,
+        "pageviews": 7,
+        "avg_engagement_seconds": 15.6,
+        "traffic_sources": {
+          "Organic Social": 3,
+          "Direct": 2
+        },
         "contact_clicks": 0,
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_55",
@@ -2343,23 +2406,49 @@
       "posted_date": "2026-04-20",
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
+        "impressions": 1,
         "ctr": 0,
-        "position": 0,
+        "position": 5,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 11.0,
+        "sessions": 0,
+        "pageviews": 0,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {},
+        "contact_clicks": 0,
+        "connect_pageviews": null,
+        "outbound_clicks_by_domain": {}
+      },
+      "triage_flag": "healthy"
+    },
+    {
+      "id": "listing_211",
+      "member_id": "56",
+      "member_name": "Elvira DiBrigit",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/lyrics-as-literature-the-future-is-female-song",
+      "title": "Lyrics as Literature: \"The Future Is Female\" Song",
+      "post_type": "listing",
+      "posted_date": "2026-12-14",
+      "gsc": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 8,
+        "top_queries": []
+      },
+      "ga4": {
+        "sessions": 2,
+        "pageviews": 2,
+        "avg_engagement_seconds": 23.0,
         "traffic_sources": {
-          "Organic Social": 1
+          "Direct": 2
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_visibility"
+      "triage_flag": "healthy"
     },
     {
       "id": "profile_57",
@@ -2371,9 +2460,9 @@
       "posted_date": "2026-03-18",
       "gsc": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 6,
         "ctr": 0,
-        "position": 7.6,
+        "position": 6.5,
         "top_queries": []
       },
       "ga4": {
@@ -2403,15 +2492,17 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 1,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Direct": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "listing_52",
@@ -2423,9 +2514,9 @@
       "posted_date": "2026-04-17",
       "gsc": {
         "clicks": 1,
-        "impressions": 15,
-        "ctr": 0.06666666666666667,
-        "position": 13.8,
+        "impressions": 17,
+        "ctr": 0.058823529411764705,
+        "position": 13.6,
         "top_queries": []
       },
       "ga4": {
@@ -2451,21 +2542,21 @@
         "clicks": 0,
         "impressions": 3,
         "ctr": 0,
-        "position": 9.7,
+        "position": 10,
         "top_queries": []
       },
       "ga4": {
         "sessions": 1,
         "pageviews": 1,
-        "avg_engagement_seconds": 126.0,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Search": 1
+          "Direct": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "listing_54",
@@ -2479,19 +2570,21 @@
         "clicks": 0,
         "impressions": 4,
         "ctr": 0,
-        "position": 4,
+        "position": 6.2,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 1,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Direct": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "listing_59",
@@ -2503,9 +2596,37 @@
       "posted_date": "2026-04-26",
       "gsc": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 6.5,
+        "position": 8,
+        "top_queries": []
+      },
+      "ga4": {
+        "sessions": 2,
+        "pageviews": 2,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {
+          "Direct": 2
+        },
+        "contact_clicks": 0,
+        "connect_pageviews": null,
+        "outbound_clicks_by_domain": {}
+      },
+      "triage_flag": "low_engagement"
+    },
+    {
+      "id": "listing_60",
+      "member_id": "57",
+      "member_name": "Darby Kennedy",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/thematic-world-history-part-1-big-questions-bold-thinking-global-understanding",
+      "title": "Thematic World History Part 1: Big Questions, Bold Thinking, Global Understanding",
+      "post_type": "listing",
+      "posted_date": "2026-04-26",
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
@@ -2517,35 +2638,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
-    },
-    {
-      "id": "listing_60",
-      "member_id": "57",
-      "member_name": "Darby Kennedy",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/thematic-world-history-part-1-big-questions-bold-thinking-global-understanding",
-      "title": "Thematic World History Part 1: Big Questions, Bold Thinking, Global Understanding",
-      "post_type": "listing",
-      "posted_date": "2026-04-26",
-      "gsc": {
-        "clicks": 1,
-        "impressions": 1,
-        "ctr": 1,
-        "position": 3,
-        "top_queries": []
-      },
-      "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 102.0,
-        "traffic_sources": {
-          "Organic Search": 1
-        },
-        "contact_clicks": 0,
-        "connect_pageviews": null,
-        "outbound_clicks_by_domain": {}
-      },
-      "triage_flag": "healthy"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "listing_61",
@@ -2563,15 +2656,17 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 1,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Direct": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "listing_157",
@@ -2582,22 +2677,30 @@
       "post_type": "listing",
       "posted_date": "2026-08-27",
       "gsc": {
-        "clicks": 1,
-        "impressions": 5,
-        "ctr": 0.2,
-        "position": 5.6,
-        "top_queries": []
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.7,
+        "top_queries": [
+          {
+            "query": "world civics",
+            "clicks": 0,
+            "impressions": 1
+          }
+        ]
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 1,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Direct": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "profile_60",
@@ -2637,15 +2740,15 @@
       "posted_date": "2026-04-24",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 10,
+        "position": 9.5,
         "top_queries": []
       },
       "ga4": {
         "sessions": 1,
         "pageviews": 1,
-        "avg_engagement_seconds": 0.0,
+        "avg_engagement_seconds": 18.0,
         "traffic_sources": {
           "Organic Social": 1
         },
@@ -2653,7 +2756,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "healthy"
     },
     {
       "id": "profile_63",
@@ -2665,25 +2768,21 @@
       "posted_date": "2026-04-05",
       "gsc": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 4,
+        "position": 5.3,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 2,
-        "pageviews": 3,
-        "avg_engagement_seconds": 4.0,
-        "traffic_sources": {
-          "Direct": 2
-        },
+        "sessions": 0,
+        "pageviews": 0,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {},
         "contact_clicks": 0,
         "connect_pageviews": 4,
-        "outbound_clicks_by_domain": {
-          "openwonderlearning.com": 1
-        }
+        "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "listing_57",
@@ -2727,17 +2826,15 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 4.0,
-        "traffic_sources": {
-          "Direct": 1
-        },
+        "sessions": 0,
+        "pageviews": 0,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {},
         "contact_clicks": 0,
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_visibility"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "profile_74",
@@ -2781,11 +2878,11 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
+        "sessions": 2,
+        "pageviews": 2,
         "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Direct": 1
+          "Direct": 2
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -2802,44 +2899,44 @@
       "post_type": "listing",
       "posted_date": "2026-05-05",
       "gsc": {
-        "clicks": 2,
-        "impressions": 115,
-        "ctr": 0.017391304347826087,
-        "position": 30.9,
+        "clicks": 3,
+        "impressions": 230,
+        "ctr": 0.013043478260869565,
+        "position": 33.3,
         "top_queries": [
+          {
+            "query": "argue hour online",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "debate classes brampton",
+            "clicks": 0,
+            "impressions": 2
+          },
           {
             "query": "debate classes milton",
             "clicks": 0,
-            "impressions": 9
+            "impressions": 28
           },
           {
             "query": "debate classes near me",
             "clicks": 0,
-            "impressions": 11
+            "impressions": 26
           },
           {
-            "query": "debate club",
+            "query": "debate classes orangeville",
             "clicks": 0,
-            "impressions": 1
-          },
-          {
-            "query": "debate clubs brampton",
-            "clicks": 0,
-            "impressions": 1
-          },
-          {
-            "query": "debate clubs milton",
-            "clicks": 0,
-            "impressions": 6
+            "impressions": 15
           }
         ]
       },
       "ga4": {
-        "sessions": 2,
-        "pageviews": 2,
-        "avg_engagement_seconds": 13.5,
+        "sessions": 4,
+        "pageviews": 3,
+        "avg_engagement_seconds": 6.8,
         "traffic_sources": {
-          "Organic Search": 2
+          "Organic Search": 4
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -2863,15 +2960,17 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 1,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Direct": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "listing_112",
@@ -2969,19 +3068,15 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 3,
-        "pageviews": 2,
-        "avg_engagement_seconds": 34.0,
-        "traffic_sources": {
-          "Organic Search": 1,
-          "Organic Social": 1,
-          "Referral": 1
-        },
+        "sessions": 0,
+        "pageviews": 0,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {},
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_visibility"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "listing_64",
@@ -2999,15 +3094,17 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 1,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Direct": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "low_visibility"
     },
     {
       "id": "profile_81",
@@ -3019,9 +3116,9 @@
       "posted_date": "2026-05-08",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 0,
         "ctr": 0,
-        "position": 6,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
@@ -3033,7 +3130,7 @@
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "listing_81",
@@ -3045,9 +3142,9 @@
       "posted_date": "2026-05-29",
       "gsc": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 21,
+        "position": 26,
         "top_queries": [
           {
             "query": "montessori business consultants",
@@ -3057,20 +3154,17 @@
         ]
       },
       "ga4": {
-        "sessions": 2,
-        "pageviews": 2,
-        "avg_engagement_seconds": 11.0,
+        "sessions": 1,
+        "pageviews": 1,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Direct": 1,
-          "Organic Search": 1
+          "Direct": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
-        "outbound_clicks_by_domain": {
-          "worldschoolingjourneys.com": 1
-        }
+        "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "listing_86",
@@ -3088,18 +3182,17 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 2,
-        "pageviews": 2,
-        "avg_engagement_seconds": 61.0,
+        "sessions": 1,
+        "pageviews": 1,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Search": 1,
           "Organic Social": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "low_engagement"
     },
     {
       "id": "profile_89",
@@ -3164,19 +3257,19 @@
       "post_type": "profile",
       "posted_date": "2026-06-07",
       "gsc": {
-        "clicks": 2,
-        "impressions": 14,
-        "ctr": 0.14285714285714285,
-        "position": 3.5,
+        "clicks": 1,
+        "impressions": 15,
+        "ctr": 0.06666666666666667,
+        "position": 4.3,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 12,
-        "pageviews": 12,
-        "avg_engagement_seconds": 5.1,
+        "sessions": 11,
+        "pageviews": 11,
+        "avg_engagement_seconds": 4.7,
         "traffic_sources": {
-          "Organic Search": 6,
-          "Direct": 5,
+          "Direct": 8,
+          "Organic Search": 2,
           "Organic Social": 1
         },
         "contact_clicks": 0,
@@ -3205,7 +3298,7 @@
         "pageviews": 1,
         "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Social": 1
+          "Direct": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -3231,12 +3324,12 @@
       "ga4": {
         "sessions": 50,
         "pageviews": 56,
-        "avg_engagement_seconds": 3.7,
+        "avg_engagement_seconds": 3.6,
         "traffic_sources": {
-          "Organic Social": 26,
+          "Organic Social": 27,
           "Direct": 14,
-          "Organic Search": 4,
           "Referral": 4,
+          "Organic Search": 3,
           "AI Assistant": 2
         },
         "contact_clicks": 0,
@@ -3264,13 +3357,12 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 4,
-        "pageviews": 4,
-        "avg_engagement_seconds": 3.8,
+        "sessions": 3,
+        "pageviews": 3,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Social": 2,
-          "Direct": 1,
-          "Organic Search": 1
+          "Direct": 2,
+          "Organic Social": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -3288,23 +3380,21 @@
       "posted_date": "2026-06-28",
       "gsc": {
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
         "position": 7,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 3,
-        "pageviews": 5,
-        "avg_engagement_seconds": 59.7,
+        "sessions": 1,
+        "pageviews": 1,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Direct": 3
+          "Direct": 1
         },
         "contact_clicks": 0,
-        "connect_pageviews": 1,
-        "outbound_clicks_by_domain": {
-          "tammy-anne.com": 1
-        }
+        "connect_pageviews": 0,
+        "outbound_clicks_by_domain": {}
       },
       "triage_flag": "high_impressions_low_ctr"
     },
@@ -3312,35 +3402,49 @@
       "id": "listing_138",
       "member_id": "95",
       "member_name": "Tammy-Anne Caldwell",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/the-transformational-teen-experience-holistic-life-skills-for-bright-sensitive-teens",
-      "title": "THE TRANSFORMATIONAL TEEN EXPERIENCE - Holistic Life Skills for Bright, Sensitive Teens",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/confidence-life-skills-for-teens-a-9-week-online-program-the-transformational-teen-experience",
+      "title": "Confidence & Life-Skills for TEENS: A 9-week online program ~ THE TRANSFORMATIONAL TEEN EXPERIENCE",
       "post_type": "listing",
       "posted_date": "2026-08-09",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/the-transformational-teen-experience-holistic-life-skills-for-bright-sensitive-teens",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 15,
-        "ctr": 0,
-        "position": 8.3,
+        "impressions": 37,
+        "ctr": 0.0,
+        "position": 24.2,
         "top_queries": [
           {
-            "query": "teen life coach online",
+            "query": "self esteem classes for youth",
+            "clicks": 0,
+            "impressions": 3
+          },
+          {
+            "query": "self-esteem classes for teens",
+            "clicks": 0,
+            "impressions": 3
+          },
+          {
+            "query": "teen confidence program brisbane",
             "clicks": 0,
             "impressions": 1
           },
           {
-            "query": "teeny experience",
+            "query": "youth confidence building program",
             "clicks": 0,
-            "impressions": 1
+            "impressions": 3
           }
         ]
       },
       "ga4": {
-        "sessions": 3,
-        "pageviews": 3,
-        "avg_engagement_seconds": 25.0,
-        "traffic_sources": {
-          "Direct": 3
-        },
+        "sessions": 0,
+        "pageviews": 0,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {},
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
@@ -3355,63 +3459,44 @@
       "title": "HOW DOES MY BRAIN LEARN & GROW? Brain-Science for Kids 6-12 & their Parents (Self-Paced Videos)",
       "post_type": "listing",
       "posted_date": "2026-08-10",
-      "aliases": [
-        {
-          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/how-does-my-brain-learn-grow-science-for-kids-aged-6-12-their-parents",
-          "since": "2026-11-09"
-        }
-      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "position": 9.0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 4,
-        "pageviews": 4,
+        "sessions": 0,
+        "pageviews": 0,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {
-          "Organic Search": 4
-        },
+        "traffic_sources": {},
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "listing_141",
       "member_id": "95",
       "member_name": "Tammy-Anne Caldwell",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/8-days-of-reading-wellbeing-brain-science-in-the-aussie-bush-ages-6-12-self-paced-videos",
-      "title": "8 Days of READING, WELLBEING & BRAIN-SCIENCE in the Aussie Bush, ages 6-12 (Self-Paced Videos)",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/reading-wellbeing-brain-science-in-the-aussie-bush-ages-6-12-self-paced-videos",
+      "title": "READING, WELLBEING & BRAIN-SCIENCE in the Aussie Bush, ages 6-12 (Self-Paced Videos)",
       "post_type": "listing",
       "posted_date": "2026-08-10",
       "aliases": [
         {
-          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/8-days-of-reading-wellbeing-brain-science-in-the-aussie-bush-age-6-12",
-          "since": "2026-11-09"
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/8-days-of-reading-wellbeing-brain-science-in-the-aussie-bush-ages-6-12-self-paced-videos",
+          "since": "2026-12-21"
         }
       ],
       "gsc": {
         "clicks": 1,
-        "impressions": 20,
-        "ctr": 0.05,
-        "position": 16.6,
-        "top_queries": [
-          {
-            "query": "what are whole brain learning programs for children and where are they offered in australia",
-            "clicks": 0,
-            "impressions": 13
-          },
-          {
-            "query": "whole brain learning chatswood",
-            "clicks": 0,
-            "impressions": 1
-          }
-        ]
+        "impressions": 14,
+        "ctr": 0.07142857142857142,
+        "position": 20.9,
+        "top_queries": []
       },
       "ga4": {
         "sessions": 2,
@@ -3465,9 +3550,9 @@
       "posted_date": "2026-07-29",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 0,
         "ctr": 0,
-        "position": 4,
+        "position": 0,
         "top_queries": []
       },
       "ga4": {
@@ -3479,7 +3564,7 @@
         "connect_pageviews": 1,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "new_no_data"
     },
     {
       "id": "listing_135",
@@ -3626,45 +3711,55 @@
       "post_type": "profile",
       "posted_date": "2026-08-29",
       "gsc": {
-        "clicks": 0,
+        "clicks": 1,
         "impressions": 4,
-        "ctr": 0,
-        "position": 5.2,
+        "ctr": 0.25,
+        "position": 5.5,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 0.0,
+        "sessions": 5,
+        "pageviews": 5,
+        "avg_engagement_seconds": 27.0,
         "traffic_sources": {
+          "Organic Search": 4,
           "Direct": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": 0,
-        "outbound_clicks_by_domain": {}
+        "outbound_clicks_by_domain": {
+          "aishagovani.com": 1
+        }
       },
-      "triage_flag": "high_impressions_low_ctr"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_164",
       "member_id": "104",
       "member_name": "Aisha Govani",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/homeschool-coaching-for-parents",
-      "title": "Homeschool Coaching for Parents",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/homeschool-coaching-for-parents-how-to-start-homeschooling-in-ontario",
+      "title": "Homeschool Coaching for Parents: How to Start Homeschooling in Ontario",
       "post_type": "listing",
       "posted_date": "2026-09-02",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/homeschool-coaching-for-parents",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
         "impressions": 0,
-        "ctr": 0,
-        "position": 0,
+        "ctr": 0.0,
+        "position": 0.0,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 0.0,
+        "sessions": 6,
+        "pageviews": 7,
+        "avg_engagement_seconds": 2.0,
         "traffic_sources": {
+          "Organic Search": 5,
           "Organic Social": 1
         },
         "contact_clicks": 0,
@@ -3709,9 +3804,9 @@
       "posted_date": "2026-09-15",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 4,
+        "position": 5,
         "top_queries": []
       },
       "ga4": {
@@ -3769,16 +3864,15 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 9,
-        "pageviews": 8,
-        "avg_engagement_seconds": 0.7,
+        "sessions": 7,
+        "pageviews": 6,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Direct": 5,
-          "Organic Search": 2,
-          "Referral": 2
+          "Referral": 4,
+          "Direct": 3
         },
         "contact_clicks": 0,
-        "connect_pageviews": 0,
+        "connect_pageviews": 3,
         "outbound_clicks_by_domain": {}
       },
       "triage_flag": "low_visibility"
@@ -3787,16 +3881,48 @@
       "id": "listing_168",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/individual-geometry-support-for-teenagers-with-math-anxiety",
-      "title": "Individual Geometry Support for Teenagers with Math Anxiety",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/online-tutor-for-high-school-geometry-1-on-1-help-for-teens-with-math-anxiety",
+      "title": "Online Tutor for High School Geometry: 1-on-1 Help for Teens with Math Anxiety",
       "post_type": "listing",
       "posted_date": "2026-09-17",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/individual-geometry-support-for-teenagers-with-math-anxiety",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0,
-        "top_queries": []
+        "impressions": 87,
+        "ctr": 0.0,
+        "position": 13.7,
+        "top_queries": [
+          {
+            "query": "anxious geometry near me",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "geometry practice with real-time feedback providers",
+            "clicks": 0,
+            "impressions": 3
+          },
+          {
+            "query": "geometry tutor for high school students",
+            "clicks": 0,
+            "impressions": 5
+          },
+          {
+            "query": "geometry tutor online",
+            "clicks": 0,
+            "impressions": 2
+          },
+          {
+            "query": "geometry tutoring emerald hills",
+            "clicks": 0,
+            "impressions": 2
+          }
+        ]
       },
       "ga4": {
         "sessions": 0,
@@ -3807,46 +3933,52 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "listing_170",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/live-geometry-support-for-homeschoolers",
-      "title": "Live Geometry Support for Homeschoolers",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/online-geometry-help-for-homeschoolers-live-group-tutoring-twice-a-week",
+      "title": "Online Geometry Help for Homeschoolers: Live Group Tutoring Twice a Week",
       "post_type": "listing",
       "posted_date": "2026-09-25",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/live-geometry-support-for-homeschoolers",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 47,
-        "ctr": 0,
-        "position": 16.8,
+        "impressions": 79,
+        "ctr": 0.0,
+        "position": 13.1,
         "top_queries": [
           {
-            "query": "geometry support",
+            "query": "high school geometry tutor online",
             "clicks": 0,
             "impressions": 1
           },
           {
-            "query": "online geometry tutor for 10th grader",
+            "query": "online geometry tutor for high school students",
             "clicks": 0,
-            "impressions": 2
+            "impressions": 9
           },
           {
-            "query": "online geometry tutor for 7th grade",
+            "query": "online geometry tutors for 12th graders",
             "clicks": 0,
             "impressions": 1
           },
           {
-            "query": "online geometry tutors for 2nd grade",
+            "query": "structured geometry tutoring curriculum services",
             "clicks": 0,
             "impressions": 1
           },
           {
-            "query": "online geometry tutors for kindergarten",
+            "query": "which providers offer geometry tutoring wwith visual llearning",
             "clicks": 0,
-            "impressions": 1
+            "impressions": 7
           }
         ]
       },
@@ -3865,15 +3997,21 @@
       "id": "listing_172",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/geometry-formula-guide-everything-you-need-in-one-printable-pdf",
-      "title": "Geometry Formula Guide: Everything You Need in One Printable PDF",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/geometry-formula-sheets-50-formulas-in-one-printable-pdf",
+      "title": "Geometry Formula Sheets: 50+ Formulas in One Printable PDF",
       "post_type": "listing",
       "posted_date": "2026-09-25",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/geometry-formula-guide-everything-you-need-in-one-printable-pdf",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0,
+        "impressions": 5,
+        "ctr": 0.0,
+        "position": 6.6,
         "top_queries": []
       },
       "ga4": {
@@ -3885,30 +4023,40 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_173",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/geometry-glossary-206-math-terms-defined-in-plain-english",
-      "title": "Geometry Glossary: 206 Math Terms Defined in Plain English",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/geometry-glossary-with-pictures-206-vocabulary-words-in-plain-english-pdf",
+      "title": "Geometry Glossary With Pictures: 206 Vocabulary Words in Plain English (PDF)",
       "post_type": "listing",
       "posted_date": "2026-09-25",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/geometry-glossary-206-math-terms-defined-in-plain-english",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 12,
-        "top_queries": []
+        "impressions": 20,
+        "ctr": 0.0,
+        "position": 5.5,
+        "top_queries": [
+          {
+            "query": "geometry glossary",
+            "clicks": 0,
+            "impressions": 5
+          }
+        ]
       },
       "ga4": {
-        "sessions": 2,
-        "pageviews": 1,
-        "avg_engagement_seconds": 0.5,
-        "traffic_sources": {
-          "Referral": 2
-        },
+        "sessions": 0,
+        "pageviews": 0,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {},
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
@@ -3919,71 +4067,72 @@
       "id": "listing_174",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/proofs-decoded-a-step-by-step-guide-for-geometry-students",
-      "title": "Proofs Decoded: A Step-by-Step Guide for Geometry Students",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/geometry-proofs-step-by-step-a-two-column-proof-guide-proofs-decoded-pdf",
+      "title": "Geometry Proofs Step by Step: A Two-Column Proof Guide (Proofs Decoded PDF)",
       "post_type": "listing",
       "posted_date": "2026-09-27",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/proofs-decoded-a-step-by-step-guide-for-geometry-students",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
-        "clicks": 2,
-        "impressions": 68,
-        "ctr": 0.029411764705882353,
-        "position": 19.4,
-        "top_queries": [
-          {
-            "query": "describe the main parts of a proof",
-            "clicks": 0,
-            "impressions": 1
-          },
-          {
-            "query": "how to learn proofs in geometry",
-            "clicks": 0,
-            "impressions": 1
-          },
-          {
-            "query": "how to understand geometry proofs",
-            "clicks": 0,
-            "impressions": 1
-          },
-          {
-            "query": "proofs help",
-            "clicks": 0,
-            "impressions": 1
-          },
-          {
-            "query": "understanding proofs",
-            "clicks": 0,
-            "impressions": 1
-          }
-        ]
+        "clicks": 0,
+        "impressions": 67,
+        "ctr": 0.0,
+        "position": 15.6,
+        "top_queries": []
       },
       "ga4": {
-        "sessions": 3,
-        "pageviews": 3,
-        "avg_engagement_seconds": 5.7,
+        "sessions": 4,
+        "pageviews": 4,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Organic Search": 2,
-          "Direct": 1
+          "Direct": 4
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "listing_175",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/personalized-career-coaching-for-teens-young-adults",
-      "title": "Personalized Career Coaching for Teens & Young Adults",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/career-coaching-for-teens-not-sure-what-to-do-after-high-school",
+      "title": "Career Coaching: For Teens Not Sure What to Do After High School",
       "post_type": "listing",
       "posted_date": "2026-09-28",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/personalized-career-coaching-for-teens-young-adults",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0,
-        "top_queries": []
+        "impressions": 6,
+        "ctr": 0.0,
+        "position": 40.8,
+        "top_queries": [
+          {
+            "query": "career coach for teens",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "career coaching for high school students",
+            "clicks": 0,
+            "impressions": 4
+          },
+          {
+            "query": "coaching for teens not in school or work",
+            "clicks": 0,
+            "impressions": 1
+          }
+        ]
       },
       "ga4": {
         "sessions": 1,
@@ -3996,21 +4145,27 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_visibility"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_176",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/teach-your-teen-to-build-a-business-with-ai-in-about-an-hour",
-      "title": "Teach Your Teen to Build a Business with AI, In About an Hour",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/how-to-start-a-business-as-a-teen-build-a-first-product-with-ai-in-about-an-hour",
+      "title": "How to Start a Business as a Teen: Build a First Product with AI in About an Hour",
       "post_type": "listing",
       "posted_date": "2026-09-28",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/teach-your-teen-to-build-a-business-with-ai-in-about-an-hour",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 8,
+        "impressions": 3,
+        "ctr": 0.0,
+        "position": 5.3,
         "top_queries": []
       },
       "ga4": {
@@ -4028,15 +4183,21 @@
       "id": "listing_177",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/15-ai-skills-to-upgrade-your-business",
-      "title": "15 AI Skills to Upgrade Your Business",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/ai-business-toolkit-for-teens-15-done-for-you-skills-for-claude-chatgpt-or-gemini",
+      "title": "AI Business Toolkit for Teens: 15 Done-for-You Skills for Claude, ChatGPT, or Gemini",
       "post_type": "listing",
       "posted_date": "2026-09-28",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/15-ai-skills-to-upgrade-your-business",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
         "impressions": 1,
-        "ctr": 0,
-        "position": 11,
+        "ctr": 0.0,
+        "position": 11.0,
         "top_queries": []
       },
       "ga4": {
@@ -4054,16 +4215,33 @@
       "id": "listing_178",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/the-college-alternatives-masterclass-5-myths-about-college-10-significantly-cheaper-options",
-      "title": "The College Alternatives Masterclass: 5 Myths About College & 10 Significantly Cheaper Options",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/alternatives-to-college-5-college-myths-10-cheaper-career-paths-after-high-school-masterclass",
+      "title": "Alternatives to College: 5 College Myths & 10 Cheaper Career Paths After High School (Masterclass)",
       "post_type": "listing",
       "posted_date": "2026-09-28",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/the-college-alternatives-masterclass-5-myths-about-college-10-significantly-cheaper-options",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0,
-        "top_queries": []
+        "impressions": 2,
+        "ctr": 0.0,
+        "position": 8.5,
+        "top_queries": [
+          {
+            "query": "alternative+courses",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "masterclass for teens",
+            "clicks": 0,
+            "impressions": 1
+          }
+        ]
       },
       "ga4": {
         "sessions": 0,
@@ -4074,56 +4252,41 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_179",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/personalized-geometry-instruction-a-complete-curriculum-built-around-your-teen",
-      "title": "Personalized Geometry Instruction: A Complete Curriculum Built Around Your Teen",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/online-homeschool-geometry-course-1-on-1-instruction-for-the-full-year",
+      "title": "Online Homeschool Geometry Course: 1-on-1 Instruction for the Full Year",
       "post_type": "listing",
       "posted_date": "2026-09-29",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/personalized-geometry-instruction-a-complete-curriculum-built-around-your-teen",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 61,
-        "ctr": 0,
-        "position": 10.5,
+        "impressions": 87,
+        "ctr": 0.0,
+        "position": 10.7,
         "top_queries": [
           {
-            "query": "flexible geometry tutoring packages customized by topic",
-            "clicks": 0,
-            "impressions": 2
-          },
-          {
-            "query": "geometry practice with real-time feedback providers",
-            "clicks": 0,
-            "impressions": 2
-          },
-          {
-            "query": "online geometry tutoring for 1st graders",
+            "query": "geometry curriculum homeschool",
             "clicks": 0,
             "impressions": 1
-          },
-          {
-            "query": "structured geometry tutoring curriculum services",
-            "clicks": 0,
-            "impressions": 9
-          },
-          {
-            "query": "which services offer structured geometry tutoring curriculums",
-            "clicks": 0,
-            "impressions": 7
           }
         ]
       },
       "ga4": {
-        "sessions": 2,
-        "pageviews": 3,
-        "avg_engagement_seconds": 22.0,
+        "sessions": 1,
+        "pageviews": 2,
+        "avg_engagement_seconds": 41.0,
         "traffic_sources": {
-          "Direct": 1,
-          "Referral": 1
+          "Direct": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -4135,15 +4298,21 @@
       "id": "listing_184",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/is-your-homeschooler-ready-for-geometry-a-free-readiness-check",
-      "title": "Is Your Homeschooler Ready for Geometry? A Free Readiness Check",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/free-geometry-readiness-test-pdf-is-your-homeschooler-ready-for-geometry",
+      "title": "Free Geometry Readiness Test (PDF): Is Your Homeschooler Ready for Geometry?",
       "post_type": "listing",
       "posted_date": "2026-10-08",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/is-your-homeschooler-ready-for-geometry-a-free-readiness-check",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0,
+        "impressions": 7,
+        "ctr": 0.0,
+        "position": 5.4,
         "top_queries": []
       },
       "ga4": {
@@ -4155,46 +4324,52 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "listing_185",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/the-regents-system-in-a-nutshell-a-free-guide-for-new-york-parents",
-      "title": "The Regents System in a Nutshell: A Free Guide for New York Parents",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/regents-diploma-vs-local-diploma-a-free-guide-for-new-york-parents",
+      "title": "Regents Diploma vs. Local Diploma: A Free Guide for New York Parents",
       "post_type": "listing",
       "posted_date": "2026-10-08",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/the-regents-system-in-a-nutshell-a-free-guide-for-new-york-parents",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 1,
-        "impressions": 228,
-        "ctr": 0.0043859649122807015,
-        "position": 11.0,
+        "impressions": 338,
+        "ctr": 0.0029585798816568047,
+        "position": 10.2,
         "top_queries": [
           {
-            "query": "what is a regents diploma",
-            "clicks": 1,
-            "impressions": 9
-          },
-          {
-            "query": "advanced regent diploma",
+            "query": "how many regents do i need to graduate",
             "clicks": 0,
             "impressions": 1
           },
           {
-            "query": "advanced regents diploma",
+            "query": "how many regents needed to graduate",
             "clicks": 0,
             "impressions": 1
           },
           {
-            "query": "advanced regents diploma nys",
-            "clicks": 0,
-            "impressions": 1
-          },
-          {
-            "query": "advanced regents diploma with honors",
+            "query": "how to get a advanced regents diploma",
             "clicks": 0,
             "impressions": 3
+          },
+          {
+            "query": "local diploma",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "local diploma nys",
+            "clicks": 0,
+            "impressions": 2
           }
         ]
       },
@@ -4216,22 +4391,22 @@
       "id": "listing_186",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/the-geometry-toolbox-formula-guide-glossary-proofs-decoded",
-      "title": "The Geometry Toolbox: Formula Guide, Glossary, & Proofs Decoded",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/geometry-formulas-vocabulary-proofs-all-you-need-to-know-in-3-pdfs-the-geometry-toolbox",
+      "title": "Geometry Formulas, Vocabulary, & Proofs: All You Need to Know in 3 PDFs (The Geometry Toolbox)",
       "post_type": "listing",
       "posted_date": "2026-10-08",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/the-geometry-toolbox-formula-guide-glossary-proofs-decoded",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 1,
-        "impressions": 34,
-        "ctr": 0.029411764705882353,
-        "position": 5.9,
-        "top_queries": [
-          {
-            "query": "geometry toolbox",
-            "clicks": 0,
-            "impressions": 1
-          }
-        ]
+        "impressions": 33,
+        "ctr": 0.030303030303030304,
+        "position": 6.2,
+        "top_queries": []
       },
       "ga4": {
         "sessions": 1,
@@ -4250,27 +4425,41 @@
       "id": "listing_187",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/your-teen-isnt-bad-at-geometry-a-free-survival-guide-for-parents",
-      "title": "Your Teen Isn't Bad at Geometry: A Free Survival Guide for Parents",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/teen-struggling-with-geometry-a-free-survival-guide-for-parents",
+      "title": "Teen Struggling With Geometry? A Free Survival Guide for Parents",
       "post_type": "listing",
       "posted_date": "2026-10-08",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/your-teen-isnt-bad-at-geometry-a-free-survival-guide-for-parents",
+          "since": "2026-12-21"
+        }
+      ],
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6,
-        "top_queries": []
+        "impressions": 8,
+        "ctr": 0.0,
+        "position": 5.0,
+        "top_queries": [
+          {
+            "query": "what do parents of a 10th grader in geometry use when the class is entirely lecture-based and it's not clicking?",
+            "clicks": 0,
+            "impressions": 2
+          }
+        ]
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 1,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Direct": 1
+        },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "listing_188",
@@ -4314,14 +4503,14 @@
       ],
       "gsc": {
         "clicks": 1,
-        "impressions": 197,
-        "ctr": 0.005076142131979695,
-        "position": 11.9,
+        "impressions": 167,
+        "ctr": 0.005988023952095809,
+        "position": 12.3,
         "top_queries": [
           {
             "query": "education cost worksheet",
             "clicks": 0,
-            "impressions": 21
+            "impressions": 26
           },
           {
             "query": "how much for 4 years",
@@ -4341,7 +4530,7 @@
           {
             "query": "tuition cost calculator template",
             "clicks": 0,
-            "impressions": 3
+            "impressions": 5
           }
         ]
       },
@@ -4364,10 +4553,42 @@
       "id": "listing_190",
       "member_id": "108",
       "member_name": "Amy Ruth Curtis",
-      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/is-your-child-ready-for-the-real-world-free-3-minute-quiz",
-      "title": "Is Your Child Ready for the Real World? Free 3-Minute Quiz",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/free-career-readiness-quiz-for-teens-is-your-teen-ready-for-life-after-high-school",
+      "title": "Free Career Readiness Quiz for Teens: Is Your Teen Ready for Life After High School?",
       "post_type": "listing",
       "posted_date": "2026-10-08",
+      "aliases": [
+        {
+          "url": "https://www.learnwitheveryavenue.com/classes-and-resources/is-your-child-ready-for-the-real-world-free-3-minute-quiz",
+          "since": "2026-12-21"
+        }
+      ],
+      "gsc": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0.0,
+        "position": 0.0,
+        "top_queries": []
+      },
+      "ga4": {
+        "sessions": 0,
+        "pageviews": 0,
+        "avg_engagement_seconds": 0.0,
+        "traffic_sources": {},
+        "contact_clicks": 0,
+        "connect_pageviews": null,
+        "outbound_clicks_by_domain": {}
+      },
+      "triage_flag": "new_no_data"
+    },
+    {
+      "id": "listing_215",
+      "member_id": "108",
+      "member_name": "Amy Ruth Curtis",
+      "url": "https://www.learnwitheveryavenue.com/classes-and-resources/high-school-math-test-prep-1-on-1-online-tutoring-for-teens",
+      "title": "High School Math Test Prep: 1-on-1 Online Tutoring for Teens",
+      "post_type": "listing",
+      "posted_date": "2026-12-17",
       "gsc": {
         "clicks": 0,
         "impressions": 0,
@@ -4396,22 +4617,24 @@
       "posted_date": "2026-09-24",
       "gsc": {
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 16,
         "ctr": 0,
-        "position": 3.5,
+        "position": 2.8,
         "top_queries": [
           {
             "query": "ebony miranda",
             "clicks": 0,
-            "impressions": 4
+            "impressions": 9
           }
         ]
       },
       "ga4": {
-        "sessions": 0,
-        "pageviews": 0,
+        "sessions": 2,
+        "pageviews": 1,
         "avg_engagement_seconds": 0.0,
-        "traffic_sources": {},
+        "traffic_sources": {
+          "Referral": 2
+        },
         "contact_clicks": 0,
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
@@ -4434,11 +4657,12 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 2,
-        "pageviews": 2,
-        "avg_engagement_seconds": 0.0,
+        "sessions": 3,
+        "pageviews": 3,
+        "avg_engagement_seconds": 1.3,
         "traffic_sources": {
-          "Direct": 2
+          "Direct": 2,
+          "Referral": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -4455,25 +4679,24 @@
       "post_type": "listing",
       "posted_date": "2026-10-04",
       "gsc": {
-        "clicks": 1,
-        "impressions": 47,
-        "ctr": 0.02127659574468085,
-        "position": 10.4,
+        "clicks": 0,
+        "impressions": 56,
+        "ctr": 0,
+        "position": 9.6,
         "top_queries": []
       },
       "ga4": {
-        "sessions": 3,
-        "pageviews": 3,
-        "avg_engagement_seconds": 2.3,
+        "sessions": 2,
+        "pageviews": 2,
+        "avg_engagement_seconds": 0.0,
         "traffic_sources": {
-          "Direct": 2,
-          "Organic Search": 1
+          "Direct": 2
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "healthy"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "profile_114",
@@ -4485,9 +4708,9 @@
       "posted_date": "2026-10-07",
       "gsc": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 8,
+        "position": 8.5,
         "top_queries": []
       },
       "ga4": {
@@ -4496,7 +4719,7 @@
         "avg_engagement_seconds": 0.0,
         "traffic_sources": {},
         "contact_clicks": 0,
-        "connect_pageviews": 1,
+        "connect_pageviews": 2,
         "outbound_clicks_by_domain": {}
       },
       "triage_flag": "low_engagement"
@@ -4511,10 +4734,15 @@
       "posted_date": "2026-10-07",
       "gsc": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 13,
         "ctr": 0,
-        "position": 11.6,
+        "position": 13.9,
         "top_queries": [
+          {
+            "query": "behave venture online",
+            "clicks": 0,
+            "impressions": 1
+          },
           {
             "query": "entrepreneurship for teens",
             "clicks": 0,
@@ -4554,19 +4782,19 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 11,
-        "pageviews": 10,
-        "avg_engagement_seconds": 1.7,
+        "sessions": 10,
+        "pageviews": 9,
+        "avg_engagement_seconds": 1.4,
         "traffic_sources": {
           "Direct": 4,
-          "Referral": 4,
-          "Organic Social": 3
+          "Organic Social": 3,
+          "Referral": 3
         },
         "contact_clicks": 0,
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_191",
@@ -4584,11 +4812,12 @@
         "top_queries": []
       },
       "ga4": {
-        "sessions": 1,
-        "pageviews": 1,
-        "avg_engagement_seconds": 0.0,
+        "sessions": 3,
+        "pageviews": 3,
+        "avg_engagement_seconds": 37.0,
         "traffic_sources": {
-          "Direct": 1
+          "Direct": 2,
+          "Organic Search": 1
         },
         "contact_clicks": 0,
         "connect_pageviews": null,
@@ -4716,8 +4945,8 @@
       "posted_date": "2026-10-28",
       "gsc": {
         "clicks": 1,
-        "impressions": 13,
-        "ctr": 0.07692307692307693,
+        "impressions": 12,
+        "ctr": 0.08333333333333333,
         "position": 5.6,
         "top_queries": []
       },
@@ -4788,7 +5017,7 @@
         "connect_pageviews": 0,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_engagement"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_206",
@@ -4800,10 +5029,16 @@
       "posted_date": "2026-12-08",
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
+        "impressions": 2,
         "ctr": 0,
-        "position": 0,
-        "top_queries": []
+        "position": 17,
+        "top_queries": [
+          {
+            "query": "history code",
+            "clicks": 0,
+            "impressions": 1
+          }
+        ]
       },
       "ga4": {
         "sessions": 0,
@@ -4814,7 +5049,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_207",
@@ -4826,9 +5061,9 @@
       "posted_date": "2026-12-08",
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
+        "impressions": 2,
         "ctr": 0,
-        "position": 0,
+        "position": 8.5,
         "top_queries": []
       },
       "ga4": {
@@ -4840,7 +5075,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "new_no_data"
+      "triage_flag": "healthy"
     },
     {
       "id": "listing_208",
@@ -4908,10 +5143,36 @@
       "posted_date": "2026-12-08",
       "gsc": {
         "clicks": 0,
-        "impressions": 0,
+        "impressions": 9,
         "ctr": 0,
-        "position": 0,
-        "top_queries": []
+        "position": 31.1,
+        "top_queries": [
+          {
+            "query": "learning with laurie",
+            "clicks": 0,
+            "impressions": 3
+          },
+          {
+            "query": "online tutoring in palm city",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "online tutoring in stuart",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "online tutoring in weston & davie",
+            "clicks": 0,
+            "impressions": 1
+          },
+          {
+            "query": "online tutoring winter garden, fl",
+            "clicks": 0,
+            "impressions": 1
+          }
+        ]
       },
       "ga4": {
         "sessions": 2,
@@ -4924,7 +5185,7 @@
         "connect_pageviews": null,
         "outbound_clicks_by_domain": {}
       },
-      "triage_flag": "low_visibility"
+      "triage_flag": "high_impressions_low_ctr"
     },
     {
       "id": "profile_120",
