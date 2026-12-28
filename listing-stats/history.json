@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "lookback_days": 28,
   "history_max_weeks": 52,
   "history": {
@@ -460,6 +460,19 @@
         "position": 5.3,
         "sessions": 2,
         "avg_engagement_seconds": 7.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 25.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -927,6 +940,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_165": [
@@ -1354,6 +1380,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 36.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_204": [
@@ -1385,11 +1424,24 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 1,
+        "impressions": 4,
         "clicks": 0,
         "ctr": 0,
-        "position": 5,
+        "position": 4.8,
         "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3.3,
+        "sessions": 2,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -1432,6 +1484,19 @@
         "position": 0,
         "sessions": 1,
         "avg_engagement_seconds": 10.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 77.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -1899,6 +1964,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_27": [
@@ -2362,6 +2440,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "profile_25": [
@@ -2821,6 +2912,19 @@
         "position": 0,
         "sessions": 2,
         "avg_engagement_seconds": 19.5,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -3288,6 +3392,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_34": [
@@ -3734,6 +3851,19 @@
         "ctr": 0,
         "position": 0,
         "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -4192,12 +4322,25 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 7,
+        "impressions": 15,
         "clicks": 1,
-        "ctr": 0.14285714285714285,
-        "position": 30.7,
+        "ctr": 0.06666666666666667,
+        "position": 30.9,
         "sessions": 2,
         "avg_engagement_seconds": 31.5,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 22,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 34.4,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -4636,6 +4779,19 @@
         "ctr": 0,
         "position": 0,
         "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -5104,6 +5260,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_79": [
@@ -5521,12 +5690,25 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 1,
-        "ctr": 0.5,
-        "position": 1,
+        "ctr": 0.3333333333333333,
+        "position": 2,
         "sessions": 1,
         "avg_engagement_seconds": 6.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -5994,6 +6176,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3.5,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_75": [
@@ -6411,6 +6606,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -6884,6 +7092,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_48": [
@@ -7325,11 +7546,24 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 4,
+        "position": 9,
         "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 16.5,
+        "sessions": 1,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -7788,6 +8022,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -8261,6 +8508,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_10": [
@@ -8688,6 +8948,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.8,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_71": [
@@ -9105,10 +9378,23 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 3,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 3.3,
+        "position": 4.8,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -9542,6 +9828,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_73": [
@@ -9969,6 +10268,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 26.5,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "profile_34": [
@@ -10432,6 +10744,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4.5,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_50": [
@@ -10883,6 +11208,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "profile_35": [
@@ -11342,6 +11680,19 @@
         "position": 5.5,
         "sessions": 1,
         "avg_engagement_seconds": 39.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -11809,6 +12160,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_12": [
@@ -12267,6 +12631,19 @@
         "ctr": 0,
         "position": 0,
         "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -12735,6 +13112,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_49": [
@@ -13181,6 +13571,19 @@
         "ctr": 0,
         "position": 0,
         "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -13639,6 +14042,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -14112,6 +14528,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_15": [
@@ -14575,6 +15004,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 1,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_62": [
@@ -14992,6 +15434,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 10,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -15001,7 +15456,7 @@
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
-        "triage_flag": "low_visibility"
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_65": [
@@ -15429,6 +15884,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_67": [
@@ -15846,11 +16314,24 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 10,
+        "impressions": 11,
         "clicks": 0,
         "ctr": 0,
-        "position": 7.7,
+        "position": 7.5,
         "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7.8,
+        "sessions": 1,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -16313,6 +16794,19 @@
         "clicks": 0,
         "ctr": 0,
         "position": 8,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -16782,6 +17276,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 1,
+        "sessions": 2,
+        "avg_engagement_seconds": 5.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "profile_39": [
@@ -17245,6 +17752,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_5": [
@@ -17708,6 +18228,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "profile_40": [
@@ -18161,6 +18694,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -18634,6 +19180,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "profile_42": [
@@ -19087,6 +19646,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -19560,6 +20132,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "profile_43": [
@@ -20013,6 +20598,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -20486,6 +21084,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "profile_44": [
@@ -20939,6 +21550,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -21412,6 +22036,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "profile_45": [
@@ -21865,10 +22502,23 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 11,
+        "impressions": 13,
         "clicks": 0,
         "ctr": 0,
-        "position": 12.4,
+        "position": 11.4,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 13,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 9,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -22328,6 +22978,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -22801,6 +23464,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_45": [
@@ -23254,6 +23930,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -23263,7 +23952,7 @@
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
-        "triage_flag": "low_visibility"
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_148": [
@@ -23691,6 +24380,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 2,
+        "clicks": 1,
+        "ctr": 0.5,
+        "position": 1,
+        "sessions": 1,
+        "avg_engagement_seconds": 9.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_149": [
@@ -24118,6 +24820,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_150": [
@@ -24535,6 +25250,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -25008,6 +25736,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_28": [
@@ -25471,6 +26212,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_29": [
@@ -25934,6 +26688,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_30": [
@@ -26387,12 +27154,25 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 7,
+        "impressions": 8,
         "clicks": 0,
         "ctr": 0,
-        "position": 25.7,
+        "position": 23.8,
         "sessions": 1,
         "avg_engagement_seconds": 3.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 17.5,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -26860,6 +27640,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_17": [
@@ -27313,6 +28106,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -27786,6 +28592,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_19": [
@@ -28239,10 +29058,23 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 10,
+        "impressions": 29,
         "clicks": 0,
         "ctr": 0,
-        "position": 30.4,
+        "position": 29.7,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 22,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 38.2,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -28702,10 +29534,23 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 7,
+        "impressions": 10,
         "clicks": 0,
         "ctr": 0,
-        "position": 31.6,
+        "position": 31.8,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 32.8,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -29165,6 +30010,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -29638,6 +30496,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_23": [
@@ -30091,10 +30962,23 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 11,
+        "impressions": 12,
         "clicks": 0,
         "ctr": 0,
-        "position": 42.3,
+        "position": 41.1,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 16.4,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -30554,6 +31438,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -31027,6 +31924,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "profile_51": [
@@ -31490,6 +32400,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_66": [
@@ -31917,6 +32840,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_74": [
@@ -32339,6 +33275,19 @@
         "ctr": 0,
         "position": 0,
         "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -32797,6 +33746,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -33270,6 +34232,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_102": [
@@ -33687,6 +34662,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -34124,6 +35112,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_111": [
@@ -34541,6 +35542,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -35014,6 +36028,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_55": [
@@ -35443,10 +36470,23 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 5,
+        "position": 7,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -35471,12 +36511,25 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 8,
+        "position": 7,
         "sessions": 2,
         "avg_engagement_seconds": 23.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -35944,6 +36997,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 5,
+        "sessions": 3,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_51": [
@@ -36390,6 +37456,19 @@
         "ctr": 0,
         "position": 0,
         "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -36846,6 +37925,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 5,
+        "clicks": 1,
+        "ctr": 0.2,
+        "position": 16,
+        "sessions": 1,
+        "avg_engagement_seconds": 7.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_53": [
@@ -37292,6 +38384,19 @@
         "ctr": 0,
         "position": 6,
         "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -37748,6 +38853,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_59": [
@@ -38187,6 +39305,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_60": [
@@ -38616,6 +39747,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -39065,6 +40209,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_157": [
@@ -39482,16 +40639,29 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 2,
+        "impressions": 7,
         "clicks": 0,
         "ctr": 0,
-        "position": 9,
+        "position": 8.7,
         "sessions": 1,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 28.7,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "profile_60": [
@@ -39955,6 +41125,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_33": [
@@ -40390,6 +41573,19 @@
         "position": 9.5,
         "sessions": 1,
         "avg_engagement_seconds": 18.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5.5,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -40857,6 +42053,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_57": [
@@ -41296,6 +42505,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "profile_69": [
@@ -41759,6 +42981,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "profile_74": [
@@ -42210,6 +43445,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_68": [
@@ -42637,6 +43885,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_69": [
@@ -43054,12 +44315,25 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 92,
+        "impressions": 150,
         "clicks": 1,
-        "ctr": 0.010869565217391304,
-        "position": 37.8,
+        "ctr": 0.006666666666666667,
+        "position": 38.2,
         "sessions": 2,
         "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 116,
+        "clicks": 1,
+        "ctr": 0.008620689655172414,
+        "position": 40.3,
+        "sessions": 2,
+        "avg_engagement_seconds": 4.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -43491,6 +44765,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_112": [
@@ -43908,6 +45195,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -44369,6 +45669,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 1,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_58": [
@@ -44786,6 +46099,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -45223,6 +46549,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 11,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_64": [
@@ -45650,6 +46989,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "profile_81": [
@@ -46067,6 +47419,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 10,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -46076,7 +47441,7 @@
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
-        "triage_flag": "new_no_data"
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_81": [
@@ -46456,6 +47821,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_86": [
@@ -46883,6 +48261,103 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 3,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
+      }
+    ],
+    "listing_212": [
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.5,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      }
+    ],
+    "listing_213": [
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      }
+    ],
+    "listing_214": [
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "profile_89": [
@@ -47300,6 +48775,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -47737,6 +49225,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "profile_92": [
@@ -48154,11 +49655,24 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 3.2,
+        "position": 3,
         "sessions": 3,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 9,
+        "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -48591,6 +50105,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_131": [
@@ -49013,6 +50540,19 @@
         "ctr": 0,
         "position": 0,
         "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 3,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -49445,6 +50985,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "profile_95": [
@@ -49862,6 +51415,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -49871,7 +51437,7 @@
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
-        "triage_flag": "high_impressions_low_ctr"
+        "triage_flag": "low_engagement"
       }
     ],
     "listing_138": [
@@ -50121,16 +51687,29 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 19,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 39.8,
+        "impressions": 32,
+        "clicks": 1,
+        "ctr": 0.03125,
+        "position": 41.6,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 22,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 39.4,
+        "sessions": 2,
+        "avg_engagement_seconds": 7.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_140": [
@@ -50368,6 +51947,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 1,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -50377,7 +51969,7 @@
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
-        "triage_flag": "new_no_data"
+        "triage_flag": "healthy"
       }
     ],
     "listing_141": [
@@ -50625,6 +52217,47 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 8.0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      }
+    ],
+    "profile_96": [
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "profile_97": [
@@ -51042,6 +52675,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -51479,6 +53125,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_135": [
@@ -51896,6 +53555,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -52333,233 +54005,9 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
-      }
-    ],
-    "profile_102": [
-      {
-        "date": "2026-11-09",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
       },
       {
-        "date": "2026-11-16",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-11-23",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 2,
-        "avg_engagement_seconds": 3.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      },
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 1,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      },
-      {
-        "date": "2026-12-14",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      }
-    ],
-    "listing_153": [
-      {
-        "date": "2026-11-09",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-11-16",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-11-23",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-12-14",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      }
-    ],
-    "listing_154": [
-      {
-        "date": "2026-11-09",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-11-16",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-11-23",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -52997,6 +54445,19 @@
         "outbound_clicks": 1,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 1,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_164": [
@@ -53424,6 +54885,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 0.0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "profile_106": [
@@ -53841,6 +55315,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -54278,6 +55765,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
       }
     ],
     "profile_107": [
@@ -54695,6 +56195,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -55132,6 +56645,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 3,
+        "avg_engagement_seconds": 1.7,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_168": [
@@ -55549,12 +57075,25 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 87,
+        "impressions": 143,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 13.7,
+        "position": 13.3,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 228,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 12.2,
+        "sessions": 1,
+        "avg_engagement_seconds": 11.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -55976,10 +57515,23 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 40,
+        "impressions": 82,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 11.2,
+        "position": 13.4,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 133,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 13.9,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -56151,16 +57703,29 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 5,
+        "impressions": 10,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 6.6,
+        "position": 9.5,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 10.0,
+        "sessions": 3,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_173": [
@@ -56326,11 +57891,24 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 15,
+        "impressions": 17,
         "clicks": 0,
         "ctr": 0.0,
         "position": 4.3,
         "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 25,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 8.3,
+        "sessions": 1,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -56501,11 +58079,24 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 15,
+        "impressions": 23,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 5.2,
+        "position": 5.6,
         "sessions": 3,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 23,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9.2,
+        "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -56664,16 +58255,29 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 6,
+        "impressions": 11,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 40.8,
+        "position": 38.1,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 10,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 34.5,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_176": [
@@ -56827,10 +58431,23 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 4.0,
+        "position": 6.3,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 6.0,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -56990,12 +58607,25 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 0,
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 0.0,
+        "position": 1.0,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 5,
+        "clicks": 1,
+        "ctr": 0.2,
+        "position": 8.2,
+        "sessions": 4,
+        "avg_engagement_seconds": 4.2,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -57153,16 +58783,29 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 2,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 8.5,
+        "position": 9.2,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 10,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 10.6,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_179": [
@@ -57316,12 +58959,25 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 24,
+        "impressions": 82,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 10.7,
+        "position": 10.9,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 31,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 11.8,
+        "sessions": 1,
+        "avg_engagement_seconds": 1.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -57467,16 +59123,29 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 7,
+        "impressions": 9,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 5.4,
+        "position": 6.1,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 10.0,
+        "sessions": 3,
+        "avg_engagement_seconds": 1.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_185": [
@@ -57618,11 +59287,24 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 110,
+        "impressions": 221,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 8.5,
+        "position": 8.8,
         "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 206,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 10.2,
+        "sessions": 2,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -57769,11 +59451,24 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 9,
+        "impressions": 15,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 4.8,
+        "position": 3.7,
         "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 8.0,
+        "sessions": 1,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -57920,10 +59615,23 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 7,
+        "impressions": 9,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 4.9,
+        "position": 4.2,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 9,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 5.1,
         "sessions": 1,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
@@ -58071,6 +59779,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -58232,6 +59953,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 8.8,
+        "sessions": 2,
+        "avg_engagement_seconds": 5.5,
+        "contact_clicks": 0,
+        "outbound_clicks": 1,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_190": [
@@ -58383,6 +60117,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 18.6,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_215": [
@@ -58401,16 +60148,29 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 0,
+        "impressions": 64,
         "clicks": 0,
         "ctr": 0,
-        "position": 0,
+        "position": 6.6,
         "sessions": 0,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 22,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 27.8,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "profile_109": [
@@ -58586,6 +60346,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "listing_180": [
@@ -58745,6 +60518,19 @@
         "position": 0,
         "sessions": 1,
         "avg_engagement_seconds": 4.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
         "connect_pageviews": null,
@@ -58912,6 +60698,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.7,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
       }
     ],
     "profile_114": [
@@ -59063,6 +60862,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 28.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
       }
     ],
     "listing_182": [
@@ -59204,11 +61016,24 @@
       },
       {
         "date": "2026-12-14",
-        "impressions": 4,
+        "impressions": 9,
         "clicks": 0,
         "ctr": 0,
-        "position": 4.2,
+        "position": 6.2,
         "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 11,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 22.6,
+        "sessions": 1,
         "avg_engagement_seconds": 0.0,
         "contact_clicks": 0,
         "outbound_clicks": 0,
@@ -59341,6 +61166,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_191": [
@@ -59444,6 +61282,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_192": [
@@ -59537,6 +61388,19 @@
       },
       {
         "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0,
@@ -59650,6 +61514,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
       }
     ],
     "listing_197": [
@@ -59741,6 +61618,19 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "listing_201": [
@@ -59808,6 +61698,716 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      }
+    ],
+    "profile_119": [
+      {
+        "date": "2026-11-23",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 1.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 9,
+        "sessions": 2,
+        "avg_engagement_seconds": 1.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
+        "avg_engagement_seconds": 13.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      }
+    ],
+    "listing_206": [
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 17,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
+      }
+    ],
+    "listing_207": [
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 9,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 3,
+        "avg_engagement_seconds": 1.3,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      }
+    ],
+    "listing_208": [
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 4.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7.7,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.2,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "healthy"
+      }
+    ],
+    "listing_209": [
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_engagement"
+      }
+    ],
+    "listing_210": [
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.5,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 9,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 31.1,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 18.4,
+        "sessions": 2,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "high_impressions_low_ctr"
+      }
+    ],
+    "profile_120": [
+      {
+        "date": "2026-11-23",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 4.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      }
+    ],
+    "profile_121": [
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 5.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      }
+    ],
+    "profile_124": [
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-12-21",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      }
+    ],
+    "profile_102": [
+      {
+        "date": "2026-11-09",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-11-16",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-11-23",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 2,
+        "avg_engagement_seconds": 3.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 1,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "low_visibility"
+      }
+    ],
+    "listing_153": [
+      {
+        "date": "2026-11-09",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-11-16",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-11-23",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      }
+    ],
+    "listing_154": [
+      {
+        "date": "2026-11-09",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": null
+      },
+      {
+        "date": "2026-11-16",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-11-23",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-11-30",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-07",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
+      },
+      {
+        "date": "2026-12-14",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 0,
+        "sessions": 0,
+        "avg_engagement_seconds": 0.0,
+        "contact_clicks": 0,
+        "outbound_clicks": 0,
+        "connect_pageviews": null,
+        "triage_flag": "new_no_data"
       }
     ],
     "profile_118": [
@@ -60038,319 +62638,6 @@
         "outbound_clicks": 0,
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
-      }
-    ],
-    "profile_119": [
-      {
-        "date": "2026-11-23",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 1,
-        "avg_engagement_seconds": 1.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 9,
-        "sessions": 2,
-        "avg_engagement_seconds": 1.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_engagement"
-      },
-      {
-        "date": "2026-12-14",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "healthy"
-      }
-    ],
-    "listing_206": [
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-12-14",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 17,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "healthy"
-      }
-    ],
-    "listing_207": [
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 8,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "new_no_data"
-      },
-      {
-        "date": "2026-12-14",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 9,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "healthy"
-      }
-    ],
-    "listing_208": [
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 1,
-        "avg_engagement_seconds": 4.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      },
-      {
-        "date": "2026-12-14",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      }
-    ],
-    "listing_209": [
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 1,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      },
-      {
-        "date": "2026-12-14",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      }
-    ],
-    "listing_210": [
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 2,
-        "avg_engagement_seconds": 0.5,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      },
-      {
-        "date": "2026-12-14",
-        "impressions": 9,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 31.1,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "high_impressions_low_ctr"
-      }
-    ],
-    "profile_120": [
-      {
-        "date": "2026-11-23",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-11-30",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 1,
-        "avg_engagement_seconds": 4.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      },
-      {
-        "date": "2026-12-07",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      },
-      {
-        "date": "2026-12-14",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "outbound_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
       }
     ],
     "profile_66": [
@@ -67770,296 +70057,6 @@
         "connect_pageviews": null,
         "triage_flag": "new_no_data"
       }
-    ],
-    "url:https://www.learnwitheveryavenue.com/classes-and-resources/online-math-tutor-elementary-middle-high-school-grades-3%E2%80%9312-1-on-1": [
-      {
-        "date": "2026-04-20",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-04-27",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-05-04",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-05-11",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-05-18",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-05-25",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-06-01",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-06-08",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-06-15",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-06-22",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-06-29",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-07-06",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-07-13",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-07-20",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-07-27",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-08-03",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-08-10",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-08-17",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-08-24",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 6.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-08-31",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-09-07",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-09-14",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-09-21",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": null,
-        "connect_pageviews": null,
-        "triage_flag": null
-      },
-      {
-        "date": "2026-09-28",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 0.0,
-        "sessions": 0,
-        "avg_engagement_seconds": 0.0,
-        "contact_clicks": 0,
-        "connect_pageviews": null,
-        "triage_flag": "low_visibility"
-      }
     ]
   },
   "urls": {
@@ -68170,6 +70167,9 @@
     "profile_81": "https://www.learnwitheveryavenue.com/coaching-mentoring/heron-berry-hill-montessori-homeschool-consulting",
     "listing_81": "https://www.learnwitheveryavenue.com/classes-and-resources/starting-a-montessori-school-%E2%80%94-consulting-mentorship",
     "listing_86": "https://www.learnwitheveryavenue.com/classes-and-resources/montessori-at-home",
+    "listing_212": "https://www.learnwitheveryavenue.com/classes-and-resources/sound-shapes-phonics-learn-to-read-through-play-ages-2-5-to-7",
+    "listing_213": "https://www.learnwitheveryavenue.com/classes-and-resources/bilingual-reading-teach-your-child-to-read-in-two-languages-ages-2-5-to-7",
+    "listing_214": "https://www.learnwitheveryavenue.com/classes-and-resources/worldschooling-destination-plans-learn-deeply-wherever-you-are",
     "profile_89": "https://www.learnwitheveryavenue.com/resources/listed-by-kayleigh",
     "profile_91": "https://www.learnwitheveryavenue.com/1-on-1-teaching/socrates-tutoring",
     "profile_92": "https://www.learnwitheveryavenue.com/1-on-1-teaching/erika-williams",
@@ -68180,13 +70180,11 @@
     "listing_138": "https://www.learnwitheveryavenue.com/classes-and-resources/confidence-life-skills-for-teens-a-9-week-online-program-the-transformational-teen-experience",
     "listing_140": "https://www.learnwitheveryavenue.com/classes-and-resources/how-does-my-brain-learn-grow-brain-science-for-kids-6-12-their-parents-self-paced-videos",
     "listing_141": "https://www.learnwitheveryavenue.com/classes-and-resources/reading-wellbeing-brain-science-in-the-aussie-bush-ages-6-12-self-paced-videos",
+    "profile_96": "https://www.learnwitheveryavenue.com/kristen-t",
     "profile_97": "https://www.learnwitheveryavenue.com/1-on-1-teaching/heidi-hiatt",
     "profile_100": "https://www.learnwitheveryavenue.com/self-paced-classes/naomi-veroczi",
     "listing_135": "https://www.learnwitheveryavenue.com/classes-and-resources/alphabet-adventures-realistic-wildlife-drawing-natural-science-handwriting-life-skills",
     "profile_101": "https://www.learnwitheveryavenue.com/tutoring/rodrigo-del-castillo",
-    "profile_102": "https://www.learnwitheveryavenue.com/resources/bianca-van-der-mescht",
-    "listing_153": "https://www.learnwitheveryavenue.com/classes-and-resources/wonder-passport-adventure-journal",
-    "listing_154": "https://www.learnwitheveryavenue.com/classes-and-resources/my-reading-journal",
     "profile_104": "https://www.learnwitheveryavenue.com/coaching-mentoring/aisha-govani",
     "listing_164": "https://www.learnwitheveryavenue.com/classes-and-resources/homeschool-coaching-for-parents-how-to-start-homeschooling-in-ontario",
     "profile_106": "https://www.learnwitheveryavenue.com/online-group-classes/tina-powick",
@@ -68222,14 +70220,14 @@
     "listing_193": "https://www.learnwitheveryavenue.com/classes-and-resources/learn-english-through-brain-development-and-emotional-intelligence",
     "listing_197": "https://www.learnwitheveryavenue.com/classes-and-resources/family-support-through-a-holistic-approach",
     "listing_201": "https://www.learnwitheveryavenue.com/classes-and-resources/yoga-for-children-and-teens",
-    "profile_118": "https://www.learnwitheveryavenue.com/1-on-1-teaching/dana-hufe",
-    "listing_200": "https://www.learnwitheveryavenue.com/classes-and-resources/writing-skills-for-middle-schoolers-organization-content-development-grammar-vocabulary",
     "profile_119": "https://www.learnwitheveryavenue.com/1-on-1-teaching/stefanie-thornburgh",
     "listing_206": "https://www.learnwitheveryavenue.com/classes-and-resources/classified-history-codes-clues-and-ciphers",
     "listing_207": "https://www.learnwitheveryavenue.com/classes-and-resources/case-file-zero-cyber-and-crime-scene-lab",
     "listing_208": "https://www.learnwitheveryavenue.com/classes-and-resources/organ-ized-crime-bio-breach",
     "listing_209": "https://www.learnwitheveryavenue.com/classes-and-resources/mythic-roots-the-other-side",
     "listing_210": "https://www.learnwitheveryavenue.com/classes-and-resources/1-1-online-tutoring-and-coaching-grades-k-9",
-    "profile_120": "https://www.learnwitheveryavenue.com/self-paced-classes/nicole-marie-majewski"
+    "profile_120": "https://www.learnwitheveryavenue.com/self-paced-classes/nicole-marie-majewski",
+    "profile_121": "https://www.learnwitheveryavenue.com/coaching-mentoring/mikes-tech-club",
+    "profile_124": "https://www.learnwitheveryavenue.com/pro/20261227202236"
   }
 }
