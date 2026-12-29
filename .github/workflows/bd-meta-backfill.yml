@@ -1,0 +1,19 @@
+name: BD users_meta backfill (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      member_ids:
+        description: "Comma-separated BD user ids to create lwea_stats_full rows for"
+        required: true
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create rows
+        env:
+          BD_API_KEY: ${{ secrets.BD_API_KEY }}
+          MEMBER_IDS: ${{ inputs.member_ids }}
+        run: python3 scripts/bd_meta_backfill.py
