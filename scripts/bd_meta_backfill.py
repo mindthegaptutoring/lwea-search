@@ -14,7 +14,9 @@ from datetime import date
 
 API = "https://www.learnwitheveryavenue.com/api/v2"
 KEY = os.environ.get("BD_API_KEY", "")
-KEY_NAME = "lwea_stats_full"
+MODE = os.environ.get("MODE", "paid")
+KEY_NAME = "lwea_stats_starter" if MODE == "starter" else "lwea_stats_full"
+WEEKS = 4 if MODE == "starter" else 52
 SKIP = {"21"}  # already has its row from the earlier test
 
 if not KEY:
@@ -35,7 +37,17 @@ def payload(member):
     for r in by_member.get(member, []):
         g = r.get("gsc") or {}
         a = r.get("ga4") or {}
-        h = hist.get(r["id"], [])[-52:]
+        h = hist.get(r["id"], [])[-WEEKS:]
+        hist_rows = [{"date": p["date"], "impressions": p["impressions"], "clicks": p["clicks"],
+                      "sessions": p["sessions"]} for p in h]
+        if MODE == "starter":
+            out["listings"].append({
+                "id": r["id"], "title": r["title"], "url": r["url"], "posted_date": r["posted_date"],
+                "ga4": {"sessions": a.get("sessions", 0), "avg_engagement_seconds": a.get("avg_engagement_seconds", 0)},
+                "gsc": {"impressions": g.get("impressions", 0), "clicks": g.get("clicks", 0)},
+                "history": hist_rows,
+            })
+            continue
         out["listings"].append({
             "id": r["id"], "title": r["title"], "url": r["url"], "posted_date": r["posted_date"],
             "ga4": {"sessions": a.get("sessions", 0), "avg_engagement_seconds": a.get("avg_engagement_seconds", 0),
@@ -43,8 +55,7 @@ def payload(member):
                     "outbound_clicks": sum((a.get("outbound_clicks_by_domain") or {}).values())},
             "gsc": {"impressions": g.get("impressions", 0), "clicks": g.get("clicks", 0), "ctr": g.get("ctr", 0),
                     "position": g.get("position", 0), "top_queries": g.get("top_queries", [])},
-            "history": [{"date": p["date"], "impressions": p["impressions"], "clicks": p["clicks"],
-                         "sessions": p["sessions"]} for p in h],
+            "history": hist_rows,
         })
     return json.dumps(out, separators=(",", ":"))
 
