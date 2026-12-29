@@ -1,0 +1,14 @@
+name: BD users_meta create test (manual)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run test
+        env:
+          BD_API_KEY: ${{ secrets.BD_API_KEY }}
+        run: python3 scripts/bd_meta_test.py
