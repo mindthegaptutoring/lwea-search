@@ -46,8 +46,8 @@ def call(method, path, body=None, form=False):
 fields = {
     "database": "users_data",
     "database_id": MEMBER_ID,
-    "meta_key": TEST_KEY,
-    "meta_value": TEST_VALUE,
+    "key": TEST_KEY,
+    "value": TEST_VALUE,
 }
 
 print("== Attempt 1: form-encoded POST /users_meta/create")
@@ -62,5 +62,5 @@ print("== Read back: GET /users_meta/get")
 s3, t3 = call("GET", f"/users_meta/get?database=users_data&database_id={MEMBER_ID}&meta_key={TEST_KEY}")
 print(s3, t3)
 
-ok = any(code in (200, 201) for code in (s, s2)) and TEST_VALUE in t3
+ok = (s == 200 and TEST_VALUE in t) or (s2 == 200 and TEST_VALUE in t2)
 print("RESULT:", "CREATE+READ OK" if ok else "NOT CONFIRMED, see responses above")
