@@ -1,0 +1,24 @@
+name: Site search terms to BD (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      site_queries:
+        description: 'JSON list: [{"query": "...", "impressions": 0, "clicks": 0}, ...]'
+        required: true
+      exclude:
+        description: "Comma-separated terms to drop (e.g. educator names)"
+        required: false
+        default: ""
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write site-wide row
+        env:
+          BD_API_KEY: ${{ secrets.BD_API_KEY }}
+          SITE_QUERIES: ${{ inputs.site_queries }}
+          EXCLUDE: ${{ inputs.exclude }}
+        run: python3 scripts/site_queries_bd_sync.py
