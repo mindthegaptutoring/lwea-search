@@ -11,4 +11,4 @@ jobs:
       - name: Run test
         env:
           BD_API_KEY: ${{ secrets.BD_API_KEY }}
-        run: python3 scripts/bd_meta_write_me.py
+        run: python3 scripts/bd_meta_write_full.py
