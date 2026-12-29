@@ -6,6 +6,10 @@ on:
       member_ids:
         description: "Comma-separated BD user ids to create lwea_stats_full rows for"
         required: true
+      mode:
+        description: "paid (lwea_stats_full, 52 weeks) or starter (lwea_stats_starter, 4 weeks, no queries or contacts)"
+        required: true
+        default: "paid"
 
 jobs:
   backfill:
@@ -16,4 +20,5 @@ jobs:
         env:
           BD_API_KEY: ${{ secrets.BD_API_KEY }}
           MEMBER_IDS: ${{ inputs.member_ids }}
+          MODE: ${{ inputs.mode }}
         run: python3 scripts/bd_meta_backfill.py
