@@ -17,7 +17,7 @@ KEY = os.environ.get("BD_API_KEY", "")
 MODE = os.environ.get("MODE", "paid")
 KEY_NAME = "lwea_stats_starter" if MODE == "starter" else "lwea_stats_full"
 WEEKS = 4 if MODE == "starter" else 52
-SKIP = {"21"}  # already has its row from the earlier test
+SKIP = set()  # no members skipped; user 21 is the test account and must always be included
 
 if not KEY:
     sys.exit("BD_API_KEY is not set")
