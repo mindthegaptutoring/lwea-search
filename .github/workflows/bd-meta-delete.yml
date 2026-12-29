@@ -1,0 +1,14 @@
+name: BD users_meta delete test row (manual)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Delete test row
+        env:
+          BD_API_KEY: ${{ secrets.BD_API_KEY }}
+        run: python3 scripts/bd_meta_delete.py
